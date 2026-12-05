@@ -105,7 +105,7 @@ int main(void)
 //	  HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_5);
 //	  HAL_Delay(330);
 
-	  toggleButtonLED ();
+	  toggleButtonLED (500);
   }
   /* USER CODE END 3 */
 }

@@ -1,0 +1,6 @@
+#ifndef _LED_H_
+#define _LED_H_
+
+void toggleLED(uint8_t freq);
+
+#endif

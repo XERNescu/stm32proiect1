@@ -6,6 +6,5 @@
 
 uint8_t buttonPressState1 = 0;
 uint8_t buttonPressState2 = 0;
-uint8_t state = 0;
 
 #endif

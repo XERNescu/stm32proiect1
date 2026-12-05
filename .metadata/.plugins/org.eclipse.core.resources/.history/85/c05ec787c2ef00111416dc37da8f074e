@@ -1,0 +1,17 @@
+#include "LED.h"
+#include "LED_I.h"
+#include "Button_I.h"
+
+void toggleLED(){
+	  if(buttonPressState1 && state) {
+	  		  	  state = 0;
+	  	  }
+
+	  if(!buttonPressState1 && !buttonPressState2){
+//		  HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_5);
+		  if(!state){
+		HAL_GPIO_TogglePin(GPIOA,GPIO_PIN_5);}
+		  state = 1;
+		  HAL_Delay(20);
+	  }
+}

@@ -26,7 +26,8 @@ Softwawre/ButtonLogic/Button.o: ../Softwawre/ButtonLogic/Button.c \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_pwr.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_pwr_ex.h \
  ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart.h \
- ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart_ex.h
+ ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart_ex.h \
+ C:/Users/XERN/Documents/stm32proiect1/P2/Softwawre/LEDLogic/LED.h
 ../Softwawre/ButtonLogic/Button.h:
 ../Softwawre/ButtonLogic/Button_I.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal.h:
@@ -56,3 +57,4 @@ Softwawre/ButtonLogic/Button.o: ../Softwawre/ButtonLogic/Button.c \
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_pwr_ex.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart.h:
 ../Drivers/STM32F0xx_HAL_Driver/Inc/stm32f0xx_hal_uart_ex.h:
+C:/Users/XERN/Documents/stm32proiect1/P2/Softwawre/LEDLogic/LED.h:
